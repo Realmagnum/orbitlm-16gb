@@ -12,8 +12,9 @@ Hugging Face checkpoint ourselves and produced two quants.
 | `orbitlm-Q8_0.gguf` | 1 978 166 304 | 8.50 | `dac0b3641bb17132f854b1b5ec09f988b2dc156bac24759cdf876cf12acd0365` |
 | `orbitlm-Q4_K_M.gguf` | 1 191 216 160 | 5.11 | `c433ad1581bba7b0a9f47e0b2fef97ef3ff6ce21a5d6f3f6bd3f14145fd86668` |
 
-The weight files are not committed to Git (3.2 GB total). Publish them as release assets or on the
-Hugging Face Hub; anyone can rebuild byte-identical files with the steps below and verify the hashes.
+**Download:** [release v1.0.0](https://github.com/Realmagnum/orbitlm-16gb/releases/tag/v1.0.0).
+The weight files are not committed to Git (3.2 GB total). Anyone can rebuild byte-identical files with
+the steps below and verify the hashes.
 
 ## Rebuild
 

@@ -133,9 +133,10 @@ GGUF сами и квантовали дважды.
 | `orbitlm-Q8_0.gguf` | 1 978 166 304 Б | 8.50 | `dac0b3641bb17132f854b1b5ec09f988b2dc156bac24759cdf876cf12acd0365` |
 | `orbitlm-Q4_K_M.gguf` | 1 191 216 160 Б | 5.11 | `c433ad1581bba7b0a9f47e0b2fef97ef3ff6ce21a5d6f3f6bd3f14145fd86668` |
 
-Они полностью воспроизводимы из базовой модели двумя командами — см. [models/MODELS.md](models/MODELS.md).
-Сами веса не закоммичены (3.2 ГБ); публикуйте их как release-ассеты или на Hugging Face Hub,
-сверяясь с контрольными суммами выше.
+**Скачать:** [релиз v1.0.0](https://github.com/Realmagnum/orbitlm-16gb/releases/tag/v1.0.0)
+(`orbitlm-Q8_0.gguf`, `orbitlm-Q4_K_M.gguf`). Они также полностью воспроизводимы из базовой модели
+двумя командами — см. [models/MODELS.md](models/MODELS.md). Веса не закоммичены в Git; после
+скачивания сверяйте SHA-256.
 
 ---
 
