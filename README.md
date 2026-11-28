@@ -143,6 +143,19 @@ verify the SHA-256 after downloading.
 
 ## Quick start
 
+**Prebuilt engine (easiest):** download
+[`llama-ouro-cuda13-linux-x86_64.tar.zst`](https://github.com/Realmagnum/orbitlm-16gb/releases/download/v1.0.0/llama-ouro-cuda13-linux-x86_64.tar.zst)
+(485 MB, Linux x86_64, sm_89 kernels, CUDA runtime bundled — only an NVIDIA driver ≥ 580 is needed):
+
+```bash
+tar -I zstd -xf llama-ouro-cuda13-linux-x86_64.tar.zst
+./llama-ouro-dist/llama-server.sh -m orbitlm-Q8_0.gguf -c 32768 -ctk q8_0 -ctv q4_0 -ngl 99 -fa on --port 18080
+```
+
+Verified with the bundled libraries only: backend `CUDA`, pp128 2 921 tok/s, tg16 63.3 tok/s (Q4_K_M).
+
+From source:
+
 ```bash
 # 1. Build llama.cpp with Ouro support (PR #29823, CUDA 13.5 from pip wheels works)
 ./scripts/build-llama-ouro.sh

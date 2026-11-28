@@ -142,6 +142,19 @@ GGUF сами и квантовали дважды.
 
 ## Быстрый старт
 
+**Готовый движок (проще всего):** скачайте
+[`llama-ouro-cuda13-linux-x86_64.tar.zst`](https://github.com/Realmagnum/orbitlm-16gb/releases/download/v1.0.0/llama-ouro-cuda13-linux-x86_64.tar.zst)
+(485 МБ, Linux x86_64, ядра sm_89, CUDA-рантайм внутри — нужен только драйвер NVIDIA ≥ 580):
+
+```bash
+tar -I zstd -xf llama-ouro-cuda13-linux-x86_64.tar.zst
+./llama-ouro-dist/llama-server.sh -m orbitlm-Q8_0.gguf -c 32768 -ctk q8_0 -ctv q4_0 -ngl 99 -fa on --port 18080
+```
+
+Проверено только с бандловыми библиотеками: backend `CUDA`, pp128 2 921 ток/с, tg16 63.3 ток/с (Q4_K_M).
+
+Из исходников:
+
 ```bash
 # 1. Собрать llama.cpp с поддержкой Ouro (PR #29823; CUDA 13.5 из pip-колёс подходит)
 ./scripts/build-llama-ouro.sh

@@ -44,3 +44,18 @@ sha256sum orbitlm-Q8_0.gguf orbitlm-Q4_K_M.gguf
 - Q4_K_M is 40 % smaller than Q8_0 and decodes ~40 % faster on GPU, but at a 4096-token budget it
   fails to finish reasoning far more often (28/50 vs 18/50). Use at least 8192 max tokens with it.
 - Both quants load with `-ctk q8_0 -ctv q4_0` at 32 768 tokens on a 16 GB card (11.8–12.4 GiB VRAM).
+
+## Prebuilt engine
+
+| Asset | Size | SHA-256 |
+|---|---|---|
+| `llama-ouro-cuda13-linux-x86_64.tar.zst` | 484 MiB | `495bfbdbc24c58dbbcc21b3dde22662f17f9485880496cb3fcf3340cea40bb07` |
+
+Linux x86_64 build of `BrandeisPatrick/llama.cpp@ouro-arch` (PR #29823) with CUDA 13.5, sm_89 kernels.
+The CUDA runtime libraries (`libcudart`, `libcublas`, `libcublasLt`, `libnvrtc`) are bundled, so the
+only host requirement is an NVIDIA driver that supports CUDA 13 (≥ 580). Contents: `bin/` with
+`llama-server`, `llama-cli`, `llama-quantize`, `llama-bench` and the ggml/llama shared objects,
+`lib/` with the CUDA runtime, `llama-server.sh` launcher, `README.txt`.
+
+Verified with the bundled libraries only: backend `CUDA`, `pp128 = 2 921 tok/s`, `tg16 = 63.3 tok/s`
+on the Q4_K_M quant.
