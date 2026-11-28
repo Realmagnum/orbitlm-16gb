@@ -20,7 +20,7 @@ This repository contains the measurements, the scripts, the exact quantized mode
 
 | Question | Answer |
 |---|---|
-| Best accuracy on 16 GB | **74.0 %** MATH-500 (vLLM, FP8 weights, 4 passes, 26 624 ctx) |
+| Best accuracy on 16 GB | **74.0 %** raw / 78 % normalised, MATH-500 (vLLM, FP8, 4 passes, 26 624 ctx) |
 | Best context | **44 032 tokens** (Q4_K_M + Q4 KV + yarn), needle verified at 37 248 |
 | Cheapest per solved problem | **2 956 tokens** (Q8_0 GGUF, 68.0 %) — within noise of FP8 |
 | Fastest decode | **57.4 tok/s** (Q4_K_M GGUF) |
