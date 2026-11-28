@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "OrbitLM-1.8B on a 16 GB GPU: engines, quantisation and context ceiling"
+message: "If you use these measurements or quantised models, cite this repository and the base model."
+type: software
+authors:
+  - name: "Realmagnum"
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://gitea.rmg7.com/magnum/orbitlm-16gb"
+references:
+  - type: software
+    title: "OrbitLM-1.8B-Thinking"
+    authors: [ai-forever]
+    url: "https://huggingface.co/ai-forever/OrbitLM-1.8B-Thinking"
+  - type: article
+    title: "Closing the Loop: Practical Training Recipes for Looped Language Models"
+    url: "https://arxiv.org/abs/2610.00673"

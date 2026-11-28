@@ -1,0 +1,14 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.001.441 I srv  llama_server: initializing ...
+0.00.001.467 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.001.571 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.003.835 I srv    load_model: loading model '/root/orbitlm-Q4_K_M.gguf'
+0.00.182.889 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.04.403.686 I cmn          init: llama threadpool init, n_threads = 12
+0.06.117.647 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 32768, kv_unified = 'false'
+0.06.122.558 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.06.122.635 I srv  server_run_i: model loaded
+0.06.122.638 I srv  server_on_li: listening on http://127.0.0.1:19960
+0.09.031.092 I srv    operator(): operator(): cleaning up before exit...

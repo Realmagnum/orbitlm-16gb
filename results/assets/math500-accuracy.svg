@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">
+<rect width="760" height="320" fill="#ffffff"/>
+<text x="70" y="34" font-size="18" font-weight="600" fill="#111827">MATH-500, 50 stratified problems</text>
+<text x="70" y="54" font-size="12" fill="#6b7280">accuracy at 8192 max tokens; RTX 4060 Ti 16 GB</text>
+<line x1="70" y1="260.0" x2="740" y2="260.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="264.0" font-size="11" text-anchor="end" fill="#9ca3af">0</text>
+<line x1="70" y1="212.5" x2="740" y2="212.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="216.5" font-size="11" text-anchor="end" fill="#9ca3af">25</text>
+<line x1="70" y1="165.0" x2="740" y2="165.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="169.0" font-size="11" text-anchor="end" fill="#9ca3af">50</text>
+<line x1="70" y1="117.5" x2="740" y2="117.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="121.5" font-size="11" text-anchor="end" fill="#9ca3af">75</text>
+<line x1="70" y1="70.0" x2="740" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60" y="74.0" font-size="11" text-anchor="end" fill="#9ca3af">100</text>
+<rect x="104.5" y="119.4" width="98.5" height="140.6" rx="6" fill="#2563eb"/>
+<text x="153.8" y="111.4" font-size="13" font-weight="600" text-anchor="middle" fill="#111827">74%</text>
+<text x="153.8" y="292" font-size="12" text-anchor="middle" fill="#374151">vLLM FP8 4p</text>
+<rect x="272.0" y="130.8" width="98.5" height="129.2" rx="6" fill="#2563eb"/>
+<text x="321.2" y="122.8" font-size="13" font-weight="600" text-anchor="middle" fill="#111827">68%</text>
+<text x="321.2" y="292" font-size="12" text-anchor="middle" fill="#374151">llama.cpp Q8_0</text>
+<rect x="439.5" y="138.4" width="98.5" height="121.6" rx="6" fill="#2563eb"/>
+<text x="488.8" y="130.4" font-size="13" font-weight="600" text-anchor="middle" fill="#111827">64%</text>
+<text x="488.8" y="292" font-size="12" text-anchor="middle" fill="#374151">vLLM FP8 3p</text>
+<rect x="607.0" y="142.2" width="98.5" height="117.8" rx="6" fill="#2563eb"/>
+<text x="656.2" y="134.2" font-size="13" font-weight="600" text-anchor="middle" fill="#111827">62%</text>
+<text x="656.2" y="292" font-size="12" text-anchor="middle" fill="#374151">llama.cpp Q4_K_M</text>
+</svg>
