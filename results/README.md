@@ -8,4 +8,7 @@
 - [summary.json](summary.json) — machine-readable aggregates.
 - `raw/` — per-case JSON (`pred`, `gold`, tokens, finish reason) and engine logs.
 
+Planned pages (see [BACKLOG.md](../BACKLOG.md)): `peer-models.md`, `prefill-chunk.md`,
+`kv-formats.md`, `concurrency.md`.
+
 Charts: `assets/math500-accuracy.svg`, `assets/tokens-per-solved.svg`.

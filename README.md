@@ -198,9 +198,14 @@ results/                   measured tables, raw per-case JSON, charts
 models/MODELS.md           quantized artifacts, checksums, reproduction
 scripts/                   build, convert, serve, bench, math500, russian, cpu
 docs/                      methodology, reproduction, limitations
+BACKLOG.md                 prioritized improvement tasks
+docs/IMPROVEMENTS.md       merged review of the measurements and what to do next
 ```
 
 ## Limitations
+
+The highest-priority fixes (a larger MATH-500 sample and a peer-model comparison) are tracked in
+[BACKLOG.md](BACKLOG.md); the reasoning behind them is in [docs/IMPROVEMENTS.md](docs/IMPROVEMENTS.md).
 
 - 50 problems give ±11 pp at 0.8 accuracy: FP8 and Q8_0 are **not** statistically separated here.
 - One run per variant per budget; GPU clocks were not pinned between variants.
