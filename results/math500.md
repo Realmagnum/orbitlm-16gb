@@ -30,8 +30,8 @@ Q4_K_M gains the most: most of its apparent regression at 4K was non-termination
 Even at 8K it truncates twice as often as FP8 (11 vs 5) and spends 30 % more tokens per task.
 
 > Note: the per-case JSON for the vLLM **4096** pass was overwritten by the later 8192 rerun
-> (temperature 0 produced identical output); its aggregate is taken from the run log. All other
-> per-case files are intact in `raw/`.
+> (temperature 0 produced identical output), so no separate file is kept; its aggregate comes from the
+> run log. All other per-case files are intact in `raw/` and named `*-max8192.json` for the second pass.
 
 ## Raw files
 
